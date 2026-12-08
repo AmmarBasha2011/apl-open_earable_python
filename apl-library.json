@@ -1,0 +1,20 @@
+{
+  "name": "open_earable_python",
+  "package": "open-earable-python",
+  "version": "1.0.0",
+  "title": "مكتبة open_earable_python — مكتبة open_earable_python للغة APL للغة APL",
+  "description": "مكتبة open_earable_python للغة APL. كلمات عربية للغة APL تلف حزمة open_earable_python.",
+  "entry": "open_earable_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "open-earable-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "open_earable_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-open_earable_python"
+}
